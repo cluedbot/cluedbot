@@ -1,0 +1,19 @@
+{
+  "name": "cluedbot",
+  "version": "1.0.0",
+  "description": "Learn what AI coding tools are actually doing — like training wheels for Claude Code",
+  "bin": {
+    "cluedbot": "./bin/cluedbot.js"
+  },
+  "keywords": ["claude", "claude-code", "learning", "ai", "education", "coding"],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "lib/",
+    "templates/"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
