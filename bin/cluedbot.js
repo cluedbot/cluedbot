@@ -21,6 +21,10 @@ switch (command) {
   case 'reset':
     require('../lib/reset.js')();
     break;
+  case 'feedback':
+  case 'notes':
+    require('../lib/feedback.js')(process.argv.slice(3));
+    break;
   case 'help':
   case '--help':
   case '-h':
@@ -32,6 +36,8 @@ Commands:
   cluedbot status       View your learning dashboard
   cluedbot level <lvl>  Set level: training-wheels, two-wheels, wheelies
   cluedbot reset        Reset your learning progress
+  cluedbot feedback     View feedback notes
+  cluedbot feedback <msg>  Leave a quick note
   cluedbot uninstall    Remove CluedBot from Claude Code
   cluedbot help         Show this help message
 `);
